@@ -1,0 +1,2 @@
+{"id":"a","subject":"sensor A","relation":"monitors","object":"bed 7","qualifiers":"spring trial","source_id":"log-1","evidence":"During the spring trial, sensor A monitors bed 7."}
+{"id":"b","subject":"bed 7","relation":"contains","object":"peas","qualifiers":"spring trial","source_id":"log-2","evidence":"Bed 7 contains peas in the spring trial."}

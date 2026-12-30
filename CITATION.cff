@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software with the commit and resource revisions used in your work."
+title: "AgriGPT: Domain Adaptation and Retrieval-Augmented Generation for Agricultural Question Answering"
+type: software
+authors:
+  - name: "AgriGPT contributors"
+repository-code: "https://github.com/ZJU-AgriGPT/AgriGPT-V1"
+keywords:
+  - agricultural question answering
+  - domain adaptation
+  - retrieval-augmented generation
+  - benchmarking

@@ -1,0 +1,7 @@
+{"id":"q:garden-01","text":"Which crop grows in the bed monitored by sensor A during the spring trial?","embedding":[1,1,1,0]}
+{"id":"p:log-1","text":"During the spring trial, sensor A monitors bed 7.","embedding":[1,1,0,0]}
+{"id":"p:log-2","text":"Bed 7 contains peas in the spring trial.","embedding":[0,1,1,0]}
+{"id":"p:log-3","text":"Orchard staff monitor air temperature with thermometers.","embedding":[0,0,0,1]}
+{"id":"g:a","text":"sensor A monitors bed 7 (spring trial) [log-1]","embedding":[1,1,0,0]}
+{"id":"g:a>b","text":"sensor A monitors bed 7 (spring trial) [log-1] → bed 7 contains peas (spring trial) [log-2]","embedding":[1,1,1,0]}
+{"id":"g:b","text":"bed 7 contains peas (spring trial) [log-2]","embedding":[0,1,1,0]}
